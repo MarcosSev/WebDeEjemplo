@@ -1,0 +1,26 @@
+{
+    "clientes": [
+        {
+            "id": 101,
+            "vip": true,
+            "nombre": "Ana García",
+            "correo": "ana@correo.com",
+            "ciudad": "Madrid"
+        }
+        ,
+        {
+            "id": 102,
+            "vip": false,
+            "nombre": "Luis Pérez",
+            "correo": "luis@correo.com",
+            "ciudad": "Valencia"
+        }
+        ,
+        {
+            "id": 103,
+            "vip": true,
+            "nombre": "Marta López",
+            "correo": "marta@correo.com",
+            "ciudad": "Sevilla"
+        }
+]}

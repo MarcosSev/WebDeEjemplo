@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<productos>
+    <producto cod_producto="1">
+        <nombre>Ratón</nombre>
+        <descripción>Dispositivo de apuntado gráfico</descripción>
+        <precio>20€</precio>
+        <categoria>Electrónica</categoria>
+        <disponibilidad estado="en_stock">20</disponibilidad>
+        <imagen href="www.imagen_ejemplo_raton.es"></imagen>
+    </producto>
+
+    <producto cod_producto="2">
+        <nombre>Lejía</nombre>
+        <descripción>Producto de limpieza</descripción>
+        <precio>5€</precio>
+        <categoria>Limpieza</categoria>
+        <disponibilidad estado="en_stock">2</disponibilidad>
+        <imagen href="www.imagen_ejemplo_lejia.es"></imagen>
+    </producto>
+
+    <producto cod_producto="3">
+        <nombre>Lámpara</nombre>
+        <descripción>Mueble de iluminación</descripción>
+        <precio>40€</precio>
+        <categoria>Iluminación</categoria>
+        <disponibilidad estado="en_stock">40</disponibilidad>
+        <imagen href="www.imagen_ejemplo_lamp.es"></imagen>
+    </producto>
+
+    <producto cod_producto="4">
+        <nombre>Teclado</nombre>
+        <descripción>Dispositivo de entrada</descripción>
+        <precio>30€</precio>
+        <categoria>Electrónica</categoria>
+        <disponibilidad estado="en_stock">15</disponibilidad>
+        <imagen href="www.imagen_ejemplo_teclado.es"></imagen>
+    </producto>
+
+    <producto cod_producto="5">
+        <nombre>Pizza</nombre>
+        <descripción>Comida congelada</descripción>
+        <precio>10€</precio>
+        <categoria>Alimentación</categoria>
+        <disponibilidad estado="en_stock">50</disponibilidad>
+        <imagen href="www.imagen_ejemplo_pizza.es"></imagen>
+    </producto>
+</productos>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<clientes>
+    <cliente id="101" vip="si">
+        <nombre>Ana García</nombre>
+        <email>ana@correo.com</email>
+        <ciudad>Madrid</ciudad>
+    </cliente>
+
+    <cliente id="102" vip="no">
+        <nombre>Luis Rodríguez</nombre>
+        <email>luis@correo.com</email>
+        <ciudad>Valencia</ciudad>
+    </cliente>
+
+    <cliente id="103" vip="si">
+        <nombre>María López</nombre>
+        <email>marta@correo.com</email>
+        <ciudad>Sevilla</ciudad>
+    </cliente>
+</clientes>
